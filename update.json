@@ -1,7 +1,7 @@
 {
-  "version": "pre-45",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-45/Drolla_Client_v_pre-45.zip",
-  "sha256": "a6c7eda860e440a8fe3cdc5331eaba6a22a8777beeb64d705e5ca787534226c3",
-  "notes": "Ingame-Menü (Rechts-Shift) jetzt für Minecraft 1.20 bis 26.3 (Fabric)\nBehoben: Fabric-Profile wie 1.21.4 starteten nicht (doppelte ASM-Bibliothek)\nViele kleine Fehler im Ingame-Menü behoben",
-  "signature": "PJTzohiDi91kBqnlS08G6voPaBy2AVQ555+DHNMJsi9ZBk8tcj+VQGNtFwRIvnHZJVx5rKtpCRjPPndcvLypBw=="
+  "version": "pre-46",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-46/Drolla_Client_v_pre-46.zip",
+  "sha256": "041f207ab3b78e20aeea69ad487b210a6b4cddedfd728848a31212677df978f4",
+  "notes": "Datenschutz: Meine Daten anfordern und Konto auf dem Drolla-Server löschen (Einstellungen → Datenschutz)\nNeue Datenschutzhinweise mit deinen Rechten, dazu Impressum & Kontakt\nSicherheit: Schutz vor manipulierten Bildern und Mod-Texten\nStartseite: zweite Knopfzeile wird nicht mehr abgeschnitten\nGamble heißt jetzt Glücksrad, bessere Tastatur- und Screenreader-Bedienung",
+  "signature": "FVoU0BLRY9tr3NZWKL8R7fKfoHAtiS3B38yaV6En43h+zOdV+aNUmyOfwk4w2wHv/h4JFgIm/bbDxhM8NW+oDA=="
 }
