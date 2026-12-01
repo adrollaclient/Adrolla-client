@@ -1,7 +1,7 @@
 {
-  "version": "pre-46",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-46/Drolla_Client_v_pre-46.zip",
-  "sha256": "041f207ab3b78e20aeea69ad487b210a6b4cddedfd728848a31212677df978f4",
-  "notes": "Datenschutz: Meine Daten anfordern und Konto auf dem Drolla-Server löschen (Einstellungen → Datenschutz)\nNeue Datenschutzhinweise mit deinen Rechten, dazu Impressum & Kontakt\nSicherheit: Schutz vor manipulierten Bildern und Mod-Texten\nStartseite: zweite Knopfzeile wird nicht mehr abgeschnitten\nGamble heißt jetzt Glücksrad, bessere Tastatur- und Screenreader-Bedienung",
-  "signature": "FVoU0BLRY9tr3NZWKL8R7fKfoHAtiS3B38yaV6En43h+zOdV+aNUmyOfwk4w2wHv/h4JFgIm/bbDxhM8NW+oDA=="
+  "version": "pre-47",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-47/Drolla_Client_v_pre-47.zip",
+  "sha256": "14e42bc82a26fa343712b192e8941c277f8434e6344d64f19c705de9a1a832a7",
+  "notes": "Neu im Ingame-Menü: Songtexte live zur Musik auf deinem PC (Spotify, YouTube ...), mit Karaoke-Einfärbung\nMusik-Player mit Titel und farbigem Fortschritt, Songtext oben, schwebend vor dir, Mitte oder unten\nAlle Anzeigen lassen sich verschieben und an der Ecke größer oder kleiner ziehen\nStart klappt auch, wenn der Fabric-Server kurz nicht erreichbar ist",
+  "signature": "yF852D1WDOW34aU3kkNHPK7Moemv8rpyn2yi5flMxQQEEugF+XYaMigDoMe+wlBbksxYYkSQB132WcRZbAcjBw=="
 }
