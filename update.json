@@ -1,7 +1,7 @@
 {
-  "version": "pre-48",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-48/Drolla_Client_v_pre-48.zip",
-  "sha256": "11dd00e7464ff714b6961c653a90bd0aa4d4b9391b0964dbc4f5c883f791f7fa",
-  "notes": "Songtexte: Text läuft bei manchen Playern nicht mehr zu früh\nSongtexte: §-Zeichen und Emojis werden sauber dargestellt\nSongtexte: Song-Erkennung startet bei Fehlern nicht mehr endlos neu\nDatenschutz: genauer, was an lrclib.net geht (nur Titel und Künstler)",
-  "signature": "FdN4K2T2KfcP8ns8H8w9WHrusC+BxofBSWsPAbnAUdDF2V3/n/WoGHkenHeMBVBKWIJOWpfzjJ8R63hrgPejBg=="
+  "version": "pre-49",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-49/Drolla_Client_v_pre-49.zip",
+  "sha256": "b0460fae6324a0ddeb4b31fbdd546ace30622441394f27cea9b876cddbb4da2c",
+  "notes": "Drolla-Capes für Freunde: eigenes Cape mit Für Freunde tragen anlegen, deine Drolla-Freunde sehen es im Spiel (Fabric 1.20 bis 26.3)\nDu siehst auch die Capes deiner Freunde\nDatenschutz: Cape ist in Datenauskunft und Konto löschen enthalten\nVorbereitung für den Discord-Status",
+  "signature": "r0XTHfqltXsYaiUI5v4XSuQhBoWB+Wg56NTbURN5t4kfIogWBLHHVNKHq8cdWdrt6bQAZRAADNIYRsUzId3oAg=="
 }
