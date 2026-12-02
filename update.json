@@ -1,7 +1,7 @@
 {
-  "version": "pre-52",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-52/Drolla_Client_v_pre-52.zip",
-  "sha256": "62cae30d37114fe393c4b2f5996d128fe7bb299864dacab1ed6f308012a16a96",
-  "notes": "Wegpunkt-Menü: Taste U oder der neue Knopf im Rechts-Shift-Menü, mit Suche, Reitern, Bearbeiten, Farbe, Teilen und Löschen\nStile für das Menü: 10 Farbstile, darunter ein echter Minecraft-Look mit Stein-Knöpfen\nSchriften für das Menü: Minecraft, Minecraft fett, Poppins, Pixel-Arcade, Terminal, Comic, Bebas (freie Schriften, Open Font License)\nPfeil unten im Menü: Menü einklappen und Anzeigen frei verschieben, solange es ausgeklappt ist, sind die Anzeigen ausgeblendet",
-  "signature": "l1Xh9ulNrjiAY6Et9RqiEPRTXE8tQyUzn3kuj6y3wsLIRAc4OJ2uIUOdciPvIQWbvX9489qw4Zd9pc72vnkVBw=="
+  "version": "pre-53",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-53/Drolla_Client_v_pre-53.zip",
+  "sha256": "805033ba88402f9bc06dff0d0185141f3733dff21b9a5ba5989dab08ad70d65f",
+  "notes": "Neue Mod-Karten im Rechts-Shift-Menü: Symbol, Name, Herz für Favoriten (stehen vorne) und Schiebeschalter\nStil-Seite neu: Karten mit Mini-Vorschau und Farbpunkten, Schriften mit großem Aa\nPfeil unten im Menü schöner: runder Griff, Leuchten, weiches Umklappen\nKnöpfe unten links verdecken keine Seiten mehr",
+  "signature": "XN3iLSCdPRrZl1RlfkprwJIZU7g6HAB0H4zpv8FGIjhxOFbIbH0WVwD6SS4EkjDU/jDoZWFH3gDJPv3Xzgz6Bg=="
 }
