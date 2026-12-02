@@ -1,7 +1,7 @@
 {
-  "version": "pre-53",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-53/Drolla_Client_v_pre-53.zip",
-  "sha256": "805033ba88402f9bc06dff0d0185141f3733dff21b9a5ba5989dab08ad70d65f",
-  "notes": "Neue Mod-Karten im Rechts-Shift-Menü: Symbol, Name, Herz für Favoriten (stehen vorne) und Schiebeschalter\nStil-Seite neu: Karten mit Mini-Vorschau und Farbpunkten, Schriften mit großem Aa\nPfeil unten im Menü schöner: runder Griff, Leuchten, weiches Umklappen\nKnöpfe unten links verdecken keine Seiten mehr",
-  "signature": "XN3iLSCdPRrZl1RlfkprwJIZU7g6HAB0H4zpv8FGIjhxOFbIbH0WVwD6SS4EkjDU/jDoZWFH3gDJPv3Xzgz6Bg=="
+  "version": "pre-54",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-54/Drolla_Client_v_pre-54.zip",
+  "sha256": "c891b54b35b1ed212726c052a4ffc211ca33939619022a7a2f5343129eb6c426",
+  "notes": "Hinweis beim Start eines Vanilla-Profils: Das Drolla-Menü (Rechts-Shift) gibt es nur mit Fabric",
+  "signature": "tM2/3rUsMXSStlMjgXZpZDokTzyNR3cbnDBnXAIHsptNT8boPxo6JXzfzutN1ko68zTnytFntla2dx75yg0sDQ=="
 }
