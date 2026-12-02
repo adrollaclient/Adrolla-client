@@ -1,7 +1,7 @@
 {
-  "version": "pre-49",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-49/Drolla_Client_v_pre-49.zip",
-  "sha256": "b0460fae6324a0ddeb4b31fbdd546ace30622441394f27cea9b876cddbb4da2c",
-  "notes": "Drolla-Capes für Freunde: eigenes Cape mit Für Freunde tragen anlegen, deine Drolla-Freunde sehen es im Spiel (Fabric 1.20 bis 26.3)\nDu siehst auch die Capes deiner Freunde\nDatenschutz: Cape ist in Datenauskunft und Konto löschen enthalten\nVorbereitung für den Discord-Status",
-  "signature": "r0XTHfqltXsYaiUI5v4XSuQhBoWB+Wg56NTbURN5t4kfIogWBLHHVNKHq8cdWdrt6bQAZRAADNIYRsUzId3oAg=="
+  "version": "pre-50",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-50/Drolla_Client_v_pre-50.zip",
+  "sha256": "c02e2f9657b0a4c2f0e98d68132f3552ab8ed441b0af6d69e0b2b89cfdb44872",
+  "notes": "Freunde im Spiel: neue Mod-Karte Freunde mit Online-Status, dazu Meldungen wenn ein Freund online kommt oder einen Server betritt\nWegpunkte teilen: auf Servern einen Wegpunkt an einen Drolla-Freund schicken, er erscheint bei ihm automatisch\nDatenschutz: geteilte Wegpunkte sind in Datenauskunft und Konto löschen enthalten",
+  "signature": "PvI84zj1fuwHDY8kGm2mUDAzun7HG5eUfIHfEZ7bFJPfAsbh0MIrISsas8EF0rDwoohEREQROWJg5zxk5XPRAw=="
 }
