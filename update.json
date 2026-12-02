@@ -1,7 +1,7 @@
 {
-  "version": "pre-51",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-51/Drolla_Client_v_pre-51.zip",
-  "sha256": "93a2688d7d4772e3b98e5e0ac639c9ff346b8a763c43aa234348bd5dea8726ff",
-  "notes": "Musik steuern: Strg + Pfeiltasten im Spiel (Pause/Weiter, nächster und vorheriger Titel) und Knöpfe im Songtexte-Menü\nAlbum-Cover im Musik-Player",
-  "signature": "WRTH6aYp191xSO4KM2Dx8ftXyrPRpfpMFzqYkuwCqVuWBi9YCrXGw07adqyDYQU/U9NgkTbv8Vg8FxxgzR3fDg=="
+  "version": "pre-52",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-52/Drolla_Client_v_pre-52.zip",
+  "sha256": "62cae30d37114fe393c4b2f5996d128fe7bb299864dacab1ed6f308012a16a96",
+  "notes": "Wegpunkt-Menü: Taste U oder der neue Knopf im Rechts-Shift-Menü, mit Suche, Reitern, Bearbeiten, Farbe, Teilen und Löschen\nStile für das Menü: 10 Farbstile, darunter ein echter Minecraft-Look mit Stein-Knöpfen\nSchriften für das Menü: Minecraft, Minecraft fett, Poppins, Pixel-Arcade, Terminal, Comic, Bebas (freie Schriften, Open Font License)\nPfeil unten im Menü: Menü einklappen und Anzeigen frei verschieben, solange es ausgeklappt ist, sind die Anzeigen ausgeblendet",
+  "signature": "l1Xh9ulNrjiAY6Et9RqiEPRTXE8tQyUzn3kuj6y3wsLIRAc4OJ2uIUOdciPvIQWbvX9489qw4Zd9pc72vnkVBw=="
 }
