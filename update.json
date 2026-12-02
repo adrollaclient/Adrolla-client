@@ -1,7 +1,7 @@
 {
-  "version": "pre-55",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-55/Drolla_Client_v_pre-55.zip",
-  "sha256": "c7c0e6988634f2ba95362e8e1cc8a14596d39fb6a5ed76c0d1bf1b3997a9255a",
-  "notes": "Ingame-Menü in allen 24 Versionen (1.20 bis 26.3) im Spiel geprüft\nEingebauter Selbsttest für Entwickler (nur mit Startparameter aktiv, ändert für Spieler nichts)",
-  "signature": "F7qbuBGCwqP/y9/uHdzgTvD9b6sJytWJ8IP75WWSk6RyNAqtVz48cZSEiqz2bgBYPdEASZ1bwSfZAXoT+YpjCQ=="
+  "version": "pre-56",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-56/Drolla_Client_v_pre-56.zip",
+  "sha256": "42ad10a977df3c8f8f6ff9a0fbe7fc28d5c0cbca613d9e726face42ae421df3e",
+  "notes": "Blockrahmen: Rahmen um den angeschauten Block in deiner Farbe (auch Regenbogen), Deckkraft, ab 1.21.11 auch dicker\nTrefferfarbe: getroffene Spieler und Mobs blitzen in deiner Farbe statt rot\nItem-Zähler: zeigt Pfeile, Blöcke, Enderperlen, Totems, Goldäpfel und Raketen im Inventar, verschiebbar wie die anderen Anzeigen",
+  "signature": "l7seFdDxdmBEY26Hs3QHzzA6peN25Ofp8pDa8Q3+q90k6g6V41vZ7GMOmoQ5bZKX9wMQ7g4SnjszzYfW488lBA=="
 }
