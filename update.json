@@ -1,7 +1,7 @@
 {
-  "version": "pre-57",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-57/Drolla_Client_v_pre-57.zip",
-  "sha256": "6ddc403488fd07e95ccf01d00cf52c895b1d11ec2dc57885330283ca0456072a",
-  "notes": "Chat mit Freunden: im Launcher (Chat-Knopf bei jedem Freund) und im Spiel (Rechts-Shift, Knopf mit Briefsymbol), Meldung bei neuen Nachrichten\nEnde-zu-Ende-verschlüsselt (X25519 + AES-256-GCM): der Drolla-Server kann nicht mitlesen, Sicherheitscode zum Vergleichen, Warnung bei geändertem Schlüssel\nVerlauf 7 Tage, nur zwischen Freunden\nCode aufgeräumt",
-  "signature": "+BLzincVSBMCnyXicwm9pAGTh8VIY/3w7UdTuKCghm6d6jVqJ8/M91xncTJkq+bwsUUqaVbKmgzIXKt3zmaaBA=="
+  "version": "pre-58",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-58/Drolla_Client_v_pre-58.zip",
+  "sha256": "d1da87d06ce5acc1640b2e241e820a0c401b77e7a9ffdbbd77a5c9fd47850b5d",
+  "notes": "Rechts-Shift-Menü jetzt auch in Vanilla-Profilen: Drolla startet sie im Hintergrund mit Fabric, nur mit der Drolla-Mod, sonst bleibt alles Vanilla\nIngame-Menü in den Einstellungen ausschalten = echtes Vanilla",
+  "signature": "zab8AcqoNNzeeialKDrMuVJTmc8wg+FOFs+v7BLxd4paKh7thT+zEZygoQyPEf+hNrrnQuA/gQymFomXWlwMDg=="
 }
