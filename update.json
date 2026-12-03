@@ -1,7 +1,7 @@
 {
-  "version": "pre-59",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-59/Drolla_Client_v_pre-59.zip",
-  "sha256": "18285dbfdfc880d84e2c7cf05364e1d7c5ff79c5a91a0e71cffbdb0ff472171b",
-  "notes": "Discord-Status: dein Discord-Profil zeigt jetzt Spielt Drolla Client mit Version, Modus und Spielzeit\nEinstellbar unter Einstellungen > Datenschutz > Discord-Status (Aus, An, Mit Server)",
-  "signature": "IGFQ4C5cjyONmS5Nmx3oyx3JD7r+1LZNjcJ4tfu3KnzugeNMabEFB2uRel4SmVJs2ljViLVprkfvmMNsEjyPDg=="
+  "version": "pre-60",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-60/Drolla_Client_v_pre-60.zip",
+  "sha256": "62c72dc54e45188f4b8a852b204096f1b994984dc94372ebdc55e8eb0224b6f8",
+  "notes": "Neuer Drolla-Titelbildschirm: Logo, große Knöpfe, dein eigener Skin mit Begrüßung\nInfokarte im Titel: Statistik, Tipps und Neuigkeiten\nAnimierter Hintergrund und dezente Menü-Sounds (abschaltbar unter Stil > Effekte)\nSkin-Suche nach Spielername repariert",
+  "signature": "yhXFfsBozF5PXb8ZopvIN5kb2gYF/EvIgTPJu8qaPditLGG6UjW/1sg8Wp69O0Wo8pj8ct2jYjT9YRWl0C3FCw=="
 }
