@@ -1,7 +1,7 @@
 {
-  "version": "pre-58",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-58/Drolla_Client_v_pre-58.zip",
-  "sha256": "d1da87d06ce5acc1640b2e241e820a0c401b77e7a9ffdbbd77a5c9fd47850b5d",
-  "notes": "Rechts-Shift-Menü jetzt auch in Vanilla-Profilen: Drolla startet sie im Hintergrund mit Fabric, nur mit der Drolla-Mod, sonst bleibt alles Vanilla\nIngame-Menü in den Einstellungen ausschalten = echtes Vanilla",
-  "signature": "zab8AcqoNNzeeialKDrMuVJTmc8wg+FOFs+v7BLxd4paKh7thT+zEZygoQyPEf+hNrrnQuA/gQymFomXWlwMDg=="
+  "version": "pre-59",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-59/Drolla_Client_v_pre-59.zip",
+  "sha256": "18285dbfdfc880d84e2c7cf05364e1d7c5ff79c5a91a0e71cffbdb0ff472171b",
+  "notes": "Discord-Status: dein Discord-Profil zeigt jetzt Spielt Drolla Client mit Version, Modus und Spielzeit\nEinstellbar unter Einstellungen > Datenschutz > Discord-Status (Aus, An, Mit Server)",
+  "signature": "IGFQ4C5cjyONmS5Nmx3oyx3JD7r+1LZNjcJ4tfu3KnzugeNMabEFB2uRel4SmVJs2ljViLVprkfvmMNsEjyPDg=="
 }
