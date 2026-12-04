@@ -1,7 +1,7 @@
 {
-  "version": "pre-62",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-62/Drolla_Client_v_pre-62.zip",
-  "sha256": "6245edc6f66033622b85972158e20f1c35eb4e28699139931e466b175c958d69",
-  "notes": "Neu: Tasten frei belegen (Drolla-Menü > TASTEN)\nNeu: Leistungsanzeige mit FPS-Kurve und Ruckler-Erkennung (MODS > Leistung)\nNeu: Kosmetik für Freunde - Namensfarbe und Flügel (Launcher > Capes)",
-  "signature": "aN/gO0GTp2fyfmds07i9xSvq29Ck893noPYhlyW/4n8zYpUw8PqOccvytxGrMHs7+eqD/QzB6uck1NYpTUisCg=="
+  "version": "pre-63",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-63/Drolla_Client_v_pre-63.zip",
+  "sha256": "1917e43a0e1ec946b8bf5abb0729f47faa1c2a7a7ece69e5b9af54d3e7bea914",
+  "notes": "Neu: Welt-Backups - gespielte Welten werden nach dem Spielen automatisch gesichert, Wiederherstellen in Setup > Spiel\nNeu: Crash-Helfer - nach einem Absturz zeigt Drolla Ursache und Lösung\nNeu: Server-Favoriten mit Ping, Spielerzahl und Freunden (Seite Server)\nAlles einzeln abschaltbar unter Setup > Spiel",
+  "signature": "gZsDV+kkdq4DcT/mLsplaV0Z8gE3Oso63maU0rflXE5MLsvMO4w/UmatemsY1ekL8FhRlw3on7yQmTuI6tODCQ=="
 }
