@@ -1,7 +1,7 @@
 {
-  "version": "pre-60",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-60/Drolla_Client_v_pre-60.zip",
-  "sha256": "62c72dc54e45188f4b8a852b204096f1b994984dc94372ebdc55e8eb0224b6f8",
-  "notes": "Neuer Drolla-Titelbildschirm: Logo, große Knöpfe, dein eigener Skin mit Begrüßung\nInfokarte im Titel: Statistik, Tipps und Neuigkeiten\nAnimierter Hintergrund und dezente Menü-Sounds (abschaltbar unter Stil > Effekte)\nSkin-Suche nach Spielername repariert",
-  "signature": "yhXFfsBozF5PXb8ZopvIN5kb2gYF/EvIgTPJu8qaPditLGG6UjW/1sg8Wp69O0Wo8pj8ct2jYjT9YRWl0C3FCw=="
+  "version": "pre-61",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-61/Drolla_Client_v_pre-61.zip",
+  "sha256": "bbdb0b33bbc2133cbce43901973ca158357ee243a385c059e75f2ed3de0a0317",
+  "notes": "Alle Minecraft-Menüs und Ladebildschirme im Drolla-Stil (abschaltbar unter Stil > Effekte)\nMusik-Tasten: Strg+Bild hoch/runter = lauter/leiser, Strg+Pfeil runter = Pause, Spotify hat Vorrang\nMehr Songtexte werden gefunden\nWegpunkte: N setzt einen Wegpunkt, M öffnet das Wegpunkt-Menü",
+  "signature": "6UuIhNmkx9Nr2lqpnCJE6Mp/59aTvY1H5avjdZDtXwAKMOcw5ol+LThU6SQApFMgaRf0HW8dYYA8/m/CXDybDA=="
 }
