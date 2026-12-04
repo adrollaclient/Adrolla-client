@@ -1,7 +1,7 @@
 {
-  "version": "pre-61",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-61/Drolla_Client_v_pre-61.zip",
-  "sha256": "bbdb0b33bbc2133cbce43901973ca158357ee243a385c059e75f2ed3de0a0317",
-  "notes": "Alle Minecraft-Menüs und Ladebildschirme im Drolla-Stil (abschaltbar unter Stil > Effekte)\nMusik-Tasten: Strg+Bild hoch/runter = lauter/leiser, Strg+Pfeil runter = Pause, Spotify hat Vorrang\nMehr Songtexte werden gefunden\nWegpunkte: N setzt einen Wegpunkt, M öffnet das Wegpunkt-Menü",
-  "signature": "6UuIhNmkx9Nr2lqpnCJE6Mp/59aTvY1H5avjdZDtXwAKMOcw5ol+LThU6SQApFMgaRf0HW8dYYA8/m/CXDybDA=="
+  "version": "pre-62",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-62/Drolla_Client_v_pre-62.zip",
+  "sha256": "6245edc6f66033622b85972158e20f1c35eb4e28699139931e466b175c958d69",
+  "notes": "Neu: Tasten frei belegen (Drolla-Menü > TASTEN)\nNeu: Leistungsanzeige mit FPS-Kurve und Ruckler-Erkennung (MODS > Leistung)\nNeu: Kosmetik für Freunde - Namensfarbe und Flügel (Launcher > Capes)",
+  "signature": "aN/gO0GTp2fyfmds07i9xSvq29Ck893noPYhlyW/4n8zYpUw8PqOccvytxGrMHs7+eqD/QzB6uck1NYpTUisCg=="
 }
