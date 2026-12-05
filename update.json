@@ -1,7 +1,7 @@
 {
-  "version": "pre-65",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-65/Drolla_Client_v_pre-65.zip",
-  "sha256": "3e4729cd5f155dbae84626112b740d5398d030e100293834ddd305ba87580151",
-  "notes": "Neu: 8 Menue-Farbstile (Galaxie, Kirschbluete, Gold, Eis, Lava, Matrix, Amethyst)\nSongtext-Stile: Neon, Umriss, Kasten, Welle, Schreibmaschine, Regenbogen (Mods > Songtexte > Stil)",
-  "signature": "dCCZPHsQWmBNNIE3jvBjjSLh67WcpAf/BzsKC5MJgKFGDmdBZf7F+GH3KmlUVxxoNuOzp9eD4RFR+quWUKQGAw=="
+  "version": "pre-66",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-66/Drolla_Client_v_pre-66.zip",
+  "sha256": "946d76ff1f6d875317dceb869ab346bf5360f4a60293e307aad502668089a136",
+  "notes": "Neu: Eigene Farben bei jeder Farbauswahl - Farbwaehler ueber das Farbfeld mit dem Stift\nSongtext 'Vor dir (schwebend)': Woerter fliegen einzeln heran, Leuchten, Funken, alte Zeile zerplatzt",
+  "signature": "Mo/gxp+9kIYT61qRy128eQ83Mb0gCTM3Llj94wpSdOtyYHgHVaJDvXxAq9L4Z+V8+gM7U45KT8VfgejhTlLADA=="
 }
