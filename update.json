@@ -1,7 +1,7 @@
 {
-  "version": "pre-69",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-69/Drolla_Client_v_pre-69.zip",
-  "sha256": "2569a14eb57580795aa64a801e0d68e2bd28ee725c410839a6d645d95664cafc",
-  "notes": "Neu: Eigener Himmel - Farbe, Farbverlauf, Weltall oder eigenes Bild, dazu Polarlicht, Sternschnuppen, Milchstrasse und mehr Sterne (Mods > Eigener Himmel)\nMehr Schriften: alle installierten Windows-Schriften und eigene .ttf/.otf-Dateien (Stil > Schrift)",
-  "signature": "RaRSyUTNguAYDYnm60N7HGc0OGk4k9JPK85GLxRS70oQtTYHva674MHc35Im4adNZ5q1Gb/m9+bXMQ4DwjLrCQ=="
+  "version": "pre-70",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-70/Drolla_Client_v_pre-70.zip",
+  "sha256": "2163833e339032f9f3a07bff70554716cd38da4c8dc6ba3cb6d6e55068c2fc04",
+  "notes": "Songtexte: bessere Erkennung - Titel, Kuenstler und Laenge werden geprueft, falsche Treffer verworfen; neuer Knopf 'Falscher Text' springt zum naechsten Treffer\nMusik-Visualizer: Auto-Verstaerkung, Farbverlauf, fallende Spitzen-Punkte, Kreis dreht sich und pulsiert im Takt",
+  "signature": "TvZ5NhfGqOUPMUfV2vrFY2S09Spwn1U1d0L867Rbtek9rgSeQmsnhViiyMCE0SGUN8etXHvSAaOxcQXZ94Z6DQ=="
 }
