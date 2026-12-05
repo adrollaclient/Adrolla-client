@@ -1,7 +1,7 @@
 {
-  "version": "pre-64",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-64/Drolla_Client_v_pre-64.zip",
-  "sha256": "de3352bc06e8009cc3f7beb7c3eeaa7e51c11b56cfbc08ddfec09212589b13d8",
-  "notes": "Neu: Songtext-Position 'In der Welt' - jede Zeile schwebt fest an einer Stelle in der Landschaft\nDrolla-Titelbildschirm jetzt auch im Demo-Modus (Demo-Welt spielen / zuruecksetzen)\nRechts-Shift-Menue passt sich kleinen Fenstern an (nichts mehr abgeschnitten)",
-  "signature": "RZS7XrRQneLmcGQ0XIgMwe7GlfJ/wffBVAELSWHmEdIQ79mYJvrpUbuEWbRqvQiA/pDVSJsTfCmyFnwn4dCGCw=="
+  "version": "pre-65",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-65/Drolla_Client_v_pre-65.zip",
+  "sha256": "3e4729cd5f155dbae84626112b740d5398d030e100293834ddd305ba87580151",
+  "notes": "Neu: 8 Menue-Farbstile (Galaxie, Kirschbluete, Gold, Eis, Lava, Matrix, Amethyst)\nSongtext-Stile: Neon, Umriss, Kasten, Welle, Schreibmaschine, Regenbogen (Mods > Songtexte > Stil)",
+  "signature": "dCCZPHsQWmBNNIE3jvBjjSLh67WcpAf/BzsKC5MJgKFGDmdBZf7F+GH3KmlUVxxoNuOzp9eD4RFR+quWUKQGAw=="
 }
