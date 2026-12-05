@@ -1,7 +1,7 @@
 {
-  "version": "pre-67",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-67/Drolla_Client_v_pre-67.zip",
-  "sha256": "c96428ddf2ab19de52f06fabc57e83713760cd61b18dd4dd608a1e893c221594",
-  "notes": "Neu: Musik-Visualizer - Balken, Kreis oder Welle im Takt deiner Musik (Mods > Musik-Visualizer)\nPartikel-Spur - Funken, Herzen, Sterne, Noten oder Blasen hinter dir, auf Wunsch im Takt der Musik (nur fuer dich sichtbar)",
-  "signature": "aVw/xG4o4eHvuVFH4+7hWNhQgt9ajuoQHGvBLoENUQQeEllV6uq17atDVkdKMxss+WnWxMzIwBvk2vbtsbcCDA=="
+  "version": "pre-68",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-68/Drolla_Client_v_pre-68.zip",
+  "sha256": "73352b3593d0343ac30cfaa1b176bfdaeae61e67006be63c148be9c768279af1",
+  "notes": "Neu: Herz-Anzeige - ueber Spielern und Monstern steht ihr Leben als Herz und Zahl (Mods > Herz-Anzeige)\nNur fuer sichtbare Wesen (nicht durch Waende), Anzeige als Herzen, Lebenspunkte, Herzen/Max oder Prozent",
+  "signature": "nSaZlJxAdqIgzFHGtdFkoc5WQ/FAycwO9tT6orr8Mn+0t3WHjni6RnObbqWvsazZOxboNo/sVblhfhkXDhy6BQ=="
 }
