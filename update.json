@@ -1,7 +1,7 @@
 {
-  "version": "pre-71",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-71/Drolla_Client_v_pre-71.zip",
-  "sha256": "ad69145d1cc2f426b63ed19faa3119eb9a68be17a196093aa28ffe47184696e0",
-  "notes": "Neu: Titelbildschirm im neuen Aufbau - Logo mittig, flache Knoepfe mit Symbolen, Drolla-Menue als Hauptknopf\nOben rechts dein Spieler-Chip und Schnellknoepfe, links deine Freunde (gruen = online), rechts unten Statistik, Tipps und Neuigkeiten",
-  "signature": "+sFc2oIBu5SO9GWPDLHxbTYrm+QSVpTrm+9bf+PMuNLwA66QlF11R9F8Oy2+DQhkOLi8fsQmERA9z5HAgtPTDA=="
+  "version": "pre-72",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-72/Drolla_Client_v_pre-72.zip",
+  "sha256": "68a7e7717da68c1ea835f91a75507ef8eb9806b7b60e551c6cf383cf355fb681",
+  "notes": "Neu: Mod-Tafel im neuen Aufbau - Kopfleiste mit Datum und Spieler, Reiter fuer Stil, Tasten, Chat, Wegpunkte und Optionen\nFilter (Neu, HUD, PvP, Musik, Welt), Favoriten-Ansicht, grosse Karten mit Zahnrad und An/Aus-Balken",
+  "signature": "+DHOlbWxnSWNRqLz870MTLI5lS3auzb1mdf1eqdf92JzlJNyyCUd0JAgd8SUWbxEdxXrs82Jm/RqJQcMo2evBQ=="
 }
