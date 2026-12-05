@@ -1,7 +1,7 @@
 {
-  "version": "pre-66",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-66/Drolla_Client_v_pre-66.zip",
-  "sha256": "946d76ff1f6d875317dceb869ab346bf5360f4a60293e307aad502668089a136",
-  "notes": "Neu: Eigene Farben bei jeder Farbauswahl - Farbwaehler ueber das Farbfeld mit dem Stift\nSongtext 'Vor dir (schwebend)': Woerter fliegen einzeln heran, Leuchten, Funken, alte Zeile zerplatzt",
-  "signature": "Mo/gxp+9kIYT61qRy128eQ83Mb0gCTM3Llj94wpSdOtyYHgHVaJDvXxAq9L4Z+V8+gM7U45KT8VfgejhTlLADA=="
+  "version": "pre-67",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-67/Drolla_Client_v_pre-67.zip",
+  "sha256": "c96428ddf2ab19de52f06fabc57e83713760cd61b18dd4dd608a1e893c221594",
+  "notes": "Neu: Musik-Visualizer - Balken, Kreis oder Welle im Takt deiner Musik (Mods > Musik-Visualizer)\nPartikel-Spur - Funken, Herzen, Sterne, Noten oder Blasen hinter dir, auf Wunsch im Takt der Musik (nur fuer dich sichtbar)",
+  "signature": "aVw/xG4o4eHvuVFH4+7hWNhQgt9ajuoQHGvBLoENUQQeEllV6uq17atDVkdKMxss+WnWxMzIwBvk2vbtsbcCDA=="
 }
