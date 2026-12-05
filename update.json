@@ -1,7 +1,7 @@
 {
-  "version": "pre-70",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-70/Drolla_Client_v_pre-70.zip",
-  "sha256": "2163833e339032f9f3a07bff70554716cd38da4c8dc6ba3cb6d6e55068c2fc04",
-  "notes": "Songtexte: bessere Erkennung - Titel, Kuenstler und Laenge werden geprueft, falsche Treffer verworfen; neuer Knopf 'Falscher Text' springt zum naechsten Treffer\nMusik-Visualizer: Auto-Verstaerkung, Farbverlauf, fallende Spitzen-Punkte, Kreis dreht sich und pulsiert im Takt",
-  "signature": "TvZ5NhfGqOUPMUfV2vrFY2S09Spwn1U1d0L867Rbtek9rgSeQmsnhViiyMCE0SGUN8etXHvSAaOxcQXZ94Z6DQ=="
+  "version": "pre-71",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-71/Drolla_Client_v_pre-71.zip",
+  "sha256": "ad69145d1cc2f426b63ed19faa3119eb9a68be17a196093aa28ffe47184696e0",
+  "notes": "Neu: Titelbildschirm im neuen Aufbau - Logo mittig, flache Knoepfe mit Symbolen, Drolla-Menue als Hauptknopf\nOben rechts dein Spieler-Chip und Schnellknoepfe, links deine Freunde (gruen = online), rechts unten Statistik, Tipps und Neuigkeiten",
+  "signature": "+sFc2oIBu5SO9GWPDLHxbTYrm+QSVpTrm+9bf+PMuNLwA66QlF11R9F8Oy2+DQhkOLi8fsQmERA9z5HAgtPTDA=="
 }
