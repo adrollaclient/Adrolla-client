@@ -1,7 +1,7 @@
 {
-  "version": "pre-68",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-68/Drolla_Client_v_pre-68.zip",
-  "sha256": "73352b3593d0343ac30cfaa1b176bfdaeae61e67006be63c148be9c768279af1",
-  "notes": "Neu: Herz-Anzeige - ueber Spielern und Monstern steht ihr Leben als Herz und Zahl (Mods > Herz-Anzeige)\nNur fuer sichtbare Wesen (nicht durch Waende), Anzeige als Herzen, Lebenspunkte, Herzen/Max oder Prozent",
-  "signature": "nSaZlJxAdqIgzFHGtdFkoc5WQ/FAycwO9tT6orr8Mn+0t3WHjni6RnObbqWvsazZOxboNo/sVblhfhkXDhy6BQ=="
+  "version": "pre-69",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-69/Drolla_Client_v_pre-69.zip",
+  "sha256": "2569a14eb57580795aa64a801e0d68e2bd28ee725c410839a6d645d95664cafc",
+  "notes": "Neu: Eigener Himmel - Farbe, Farbverlauf, Weltall oder eigenes Bild, dazu Polarlicht, Sternschnuppen, Milchstrasse und mehr Sterne (Mods > Eigener Himmel)\nMehr Schriften: alle installierten Windows-Schriften und eigene .ttf/.otf-Dateien (Stil > Schrift)",
+  "signature": "RaRSyUTNguAYDYnm60N7HGc0OGk4k9JPK85GLxRS70oQtTYHva674MHc35Im4adNZ5q1Gb/m9+bXMQ4DwjLrCQ=="
 }
