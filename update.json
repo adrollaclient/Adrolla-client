@@ -1,7 +1,7 @@
 {
-  "version": "pre-76",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-76/Drolla_Client_v_pre-76.zip",
-  "sha256": "f545f0172669d75ec5c742a8a819dd998cb34141b6b2311ea74691b287fae56a",
-  "notes": "Neu: Alle Drolla-Spieler sehen jetzt gegenseitig ihre Haustiere und Emotes\nAbschaltbar in den Einstellungen von Emotes und Haustier",
-  "signature": "Iv8BDv7XxsmpYTa8rfH+AVPHjHvthu1Z3+M78XGW3+5aoa9bKpSJztNVOQ2OfOlp5hzVm2Is84EiJ9hnY+mrBQ=="
+  "version": "pre-77",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-77/Drolla_Client_v_pre-77.zip",
+  "sha256": "4ad33aec0c59a76438a07583712abe7bbd00fd30d0f18cad13574a386ce71e2d",
+  "notes": "Shop: 16 neue Emotes, 18 neue Haustiere, 14 neue Namensfarben und 10 Effekte (Halo, Krone, Schnee ...)\nEmote-Rad mit Seiten: Mausrad oder Klick in die Mitte\nViele Fehler behoben: Emotes mit Ruestung, schiefe Koepfe, Haustiere beim Blocksetzen und bei Unsichtbaren, Replay-Clip",
+  "signature": "e/wH+d5Yw0bciB7sC1CemFddUkECHMXUW2mnXidoza3hXCZIJ9eo1hCLg7P5Vb6QY3NblWjPYkj0c6JFwPJ1Ag=="
 }
