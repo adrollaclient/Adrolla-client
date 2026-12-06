@@ -1,7 +1,7 @@
 {
-  "version": "pre-75",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-75/Drolla_Client_v_pre-75.zip",
-  "sha256": "33bc51ca02196204dc3dfdec58d860ff4fc01b379c9620f32afa9f9bd2acc6d9",
-  "notes": "Neu: Drolla-Shop - kaufe mit deinen Drollas Emotes, Haustiere, Namensfarben und Fluegel\nGratis: Winken und die Katze; schon gewaehlte Namensfarbe und Fluegel bleiben dir\nIm Spiel: gesperrte Emotes haben ein Schloss und zeigen den Preis",
-  "signature": "LAibua4MEyNaieVj6nJLRvUV/MBaeqOvAorb4nBF44/fKvg+vhuvU+z9GSwIMT+Ca59weyZHdD1bw5KUbbRGBg=="
+  "version": "pre-76",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-76/Drolla_Client_v_pre-76.zip",
+  "sha256": "f545f0172669d75ec5c742a8a819dd998cb34141b6b2311ea74691b287fae56a",
+  "notes": "Neu: Alle Drolla-Spieler sehen jetzt gegenseitig ihre Haustiere und Emotes\nAbschaltbar in den Einstellungen von Emotes und Haustier",
+  "signature": "Iv8BDv7XxsmpYTa8rfH+AVPHjHvthu1Z3+M78XGW3+5aoa9bKpSJztNVOQ2OfOlp5hzVm2Is84EiJ9hnY+mrBQ=="
 }
