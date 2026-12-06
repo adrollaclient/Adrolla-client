@@ -1,7 +1,7 @@
 {
-  "version": "pre-74",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-74/Drolla_Client_v_pre-74.zip",
-  "sha256": "60a9237f1591a27c331e1b998214cafd2125a838cffffa0e039cf8f93f31eeb8",
-  "notes": "Neu: Replay-Clip - F8 speichert die letzten Sekunden als Video (drolla/clips)\nSession-Statistik: Kills, Tode, K/D, Kill-Serie, Spielzeit und Strecke als Anzeige\nEmotes: Taste B oeffnet das Emote-Rad (Winken, Tanzen, Dab, Jubeln ...)\nHaustier: Katze, Hund, Fuchs, Allay, Biene und mehr laufen dir hinterher",
-  "signature": "+mWmz45RYO2A43SL7yYgWC2Uadg1NfeEdAzGBOV/okIXWnNHeuEwknXRgaD2lJxwzaahgryJrYd7Gf6npnX0DA=="
+  "version": "pre-75",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-75/Drolla_Client_v_pre-75.zip",
+  "sha256": "33bc51ca02196204dc3dfdec58d860ff4fc01b379c9620f32afa9f9bd2acc6d9",
+  "notes": "Neu: Drolla-Shop - kaufe mit deinen Drollas Emotes, Haustiere, Namensfarben und Fluegel\nGratis: Winken und die Katze; schon gewaehlte Namensfarbe und Fluegel bleiben dir\nIm Spiel: gesperrte Emotes haben ein Schloss und zeigen den Preis",
+  "signature": "LAibua4MEyNaieVj6nJLRvUV/MBaeqOvAorb4nBF44/fKvg+vhuvU+z9GSwIMT+Ca59weyZHdD1bw5KUbbRGBg=="
 }
