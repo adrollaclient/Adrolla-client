@@ -1,7 +1,7 @@
 {
-  "version": "pre-72",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-72/Drolla_Client_v_pre-72.zip",
-  "sha256": "68a7e7717da68c1ea835f91a75507ef8eb9806b7b60e551c6cf383cf355fb681",
-  "notes": "Neu: Mod-Tafel im neuen Aufbau - Kopfleiste mit Datum und Spieler, Reiter fuer Stil, Tasten, Chat, Wegpunkte und Optionen\nFilter (Neu, HUD, PvP, Musik, Welt), Favoriten-Ansicht, grosse Karten mit Zahnrad und An/Aus-Balken",
-  "signature": "+DHOlbWxnSWNRqLz870MTLI5lS3auzb1mdf1eqdf92JzlJNyyCUd0JAgd8SUWbxEdxXrs82Jm/RqJQcMo2evBQ=="
+  "version": "pre-73",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-73/Drolla_Client_v_pre-73.zip",
+  "sha256": "03ba7535cdc044a9f8e8e77c84331788c17deba5f72d8f03b0faa47b6f52fafe",
+  "notes": "Neu: Kampf-Effekte - Schadenszahlen, Treffer-Funken, Kill-Effekt (Seele, Explosion, Blitz, Konfetti) und Aura um dich\nMusik-Visualizer: Spektrum-Kreis, Neon-Linie, Balken mit Spiegelung und Rand-Blitz bei jedem Schlag\nMenue: neue Hintergruende (Sternenflug, Netz, Wellen, Gluehwuermchen), Maus-Leuchten, Klick-Wellen und Seitenwechsel-Effekt",
+  "signature": "t0/3f4Qot1lzSuty7pkuL4m/99K/sFDzXbxGbYl6b30RIkuRDFjr6NYaiFrmYrScNM/TyfjFYpypSPJVQ0R7Bg=="
 }
