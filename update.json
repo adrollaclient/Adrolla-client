@@ -1,7 +1,7 @@
 {
-  "version": "pre-77",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-77/Drolla_Client_v_pre-77.zip",
-  "sha256": "4ad33aec0c59a76438a07583712abe7bbd00fd30d0f18cad13574a386ce71e2d",
-  "notes": "Shop: 16 neue Emotes, 18 neue Haustiere, 14 neue Namensfarben und 10 Effekte (Halo, Krone, Schnee ...)\nEmote-Rad mit Seiten: Mausrad oder Klick in die Mitte\nViele Fehler behoben: Emotes mit Ruestung, schiefe Koepfe, Haustiere beim Blocksetzen und bei Unsichtbaren, Replay-Clip",
-  "signature": "e/wH+d5Yw0bciB7sC1CemFddUkECHMXUW2mnXidoza3hXCZIJ9eo1hCLg7P5Vb6QY3NblWjPYkj0c6JFwPJ1Ag=="
+  "version": "pre-78",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-78/Drolla_Client_v_pre-78.zip",
+  "sha256": "43933c13add339cf0d3f4bd080bfdee7790a8384550a12dce17e77f5601a2dd6",
+  "notes": "Shop mit 231 Artikeln: 56 Haustiere (davon 28 eigene Drolla-Figuren) und 56 Emotes mit Salto, Kopfstand und mehr\nNeu: Kleiderschrank mit Hueten, Ruecken- und Schultersachen, 24 Effekte und 44 Namensfarben\nBis zu 5 Haustiere gleichzeitig und der Haustier-Baukasten\nHaustiere, Emotes, Kleidung und Effekte sehen auch andere Drolla-Spieler",
+  "signature": "RiMduRjaKxULXa4Ke5dLHEEK6bKv+S8QQd2TE9WGNs1Y6t0WRzxA8rsv7MEkun1GeoMNFZYnmk/PyEooocjWBA=="
 }
