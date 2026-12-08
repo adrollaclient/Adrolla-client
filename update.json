@@ -1,7 +1,7 @@
 {
-  "version": "pre-79",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-79/Drolla_Client_v_pre-79.zip",
-  "sha256": "f0470e21301b5b1584ff257d104f92b2b0ede1392f21019c7b3bcadc0740939d",
-  "notes": "Neuer Shop: 3D-Bilder fuer alle Artikel, Anprobe, Suche, Filter, Kaufen und Anlegen\nAlle Huete, Ruecken- und Schultersachen viel detailreicher\n30 neue Cosmetics, z. B. Koenigskrone, Astronaut, Phoenix, Mechafluegel und Dschinni\nHaustiere, die es in Minecraft schon gibt, sind weg\nNeue Preise (doppelt so hoch), seltene Namensfarben sind jetzt episch",
-  "signature": "n5clUJ/FtRxyPy6tyHJHR+XT/4umFqb9HMeYCK2OO7aqcvKofU5zTdRXtXqUviOqbZvJvSdVguX185fgzYuyDA=="
+  "version": "pre-80",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-80/Drolla_Client_v_pre-80.zip",
+  "sha256": "d82ebdc4485b744892242b43e4487d7a440226e973624a66f9dc1a6a91275e22",
+  "notes": "Neues Code-Feld unter Setup > Konto\n24 neue Cosmetics, z. B. Discokugel, Regenbogen, Eisfluegel, Roboterarme und Donut\nVon allem nur noch eins ausruesten - auch nur noch ein Haustier",
+  "signature": "VlZ9J8hkvmm++K8PtOPlM3C+fcP3ki1dDd/kSBKqyRNdvwpZSn+Ur/qKK9/W1CDCnxWMbHQDPCNpZQyW7Pq+Bw=="
 }
