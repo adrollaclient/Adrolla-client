@@ -1,7 +1,7 @@
 {
-  "version": "pre-80",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-80/Drolla_Client_v_pre-80.zip",
-  "sha256": "d82ebdc4485b744892242b43e4487d7a440226e973624a66f9dc1a6a91275e22",
-  "notes": "Neues Code-Feld unter Setup > Konto\n24 neue Cosmetics, z. B. Discokugel, Regenbogen, Eisfluegel, Roboterarme und Donut\nVon allem nur noch eins ausruesten - auch nur noch ein Haustier",
-  "signature": "VlZ9J8hkvmm++K8PtOPlM3C+fcP3ki1dDd/kSBKqyRNdvwpZSn+Ur/qKK9/W1CDCnxWMbHQDPCNpZQyW7Pq+Bw=="
+  "version": "pre-81",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-81/Drolla_Client_v_pre-81.zip",
+  "sha256": "3866ebb061aec2c53cdc687856564098cd818a0c2462559c9e8a9627b7ac923e",
+  "notes": "Schoenere Symbole im Spielmenue (Zahnrad, Mods, Farben, Tastatur, Chat, Wegpunkte)\nDie Scrollleiste im Menue kann man jetzt ziehen\nKein Scrollen mehr ins Leere",
+  "signature": "e7MBY/JjL1J2A6b4dVaGF3zg4NpvpfuCyel5i6GjRlKGsAVjZ2cjQ6JLDTS3HW3Pbg4rCCYwEv2vrBK/tjnHCQ=="
 }
