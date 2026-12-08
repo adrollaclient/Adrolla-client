@@ -1,7 +1,7 @@
 {
-  "version": "pre-78",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-78/Drolla_Client_v_pre-78.zip",
-  "sha256": "43933c13add339cf0d3f4bd080bfdee7790a8384550a12dce17e77f5601a2dd6",
-  "notes": "Shop mit 231 Artikeln: 56 Haustiere (davon 28 eigene Drolla-Figuren) und 56 Emotes mit Salto, Kopfstand und mehr\nNeu: Kleiderschrank mit Hueten, Ruecken- und Schultersachen, 24 Effekte und 44 Namensfarben\nBis zu 5 Haustiere gleichzeitig und der Haustier-Baukasten\nHaustiere, Emotes, Kleidung und Effekte sehen auch andere Drolla-Spieler",
-  "signature": "RiMduRjaKxULXa4Ke5dLHEEK6bKv+S8QQd2TE9WGNs1Y6t0WRzxA8rsv7MEkun1GeoMNFZYnmk/PyEooocjWBA=="
+  "version": "pre-79",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-79/Drolla_Client_v_pre-79.zip",
+  "sha256": "f0470e21301b5b1584ff257d104f92b2b0ede1392f21019c7b3bcadc0740939d",
+  "notes": "Neuer Shop: 3D-Bilder fuer alle Artikel, Anprobe, Suche, Filter, Kaufen und Anlegen\nAlle Huete, Ruecken- und Schultersachen viel detailreicher\n30 neue Cosmetics, z. B. Koenigskrone, Astronaut, Phoenix, Mechafluegel und Dschinni\nHaustiere, die es in Minecraft schon gibt, sind weg\nNeue Preise (doppelt so hoch), seltene Namensfarben sind jetzt episch",
+  "signature": "n5clUJ/FtRxyPy6tyHJHR+XT/4umFqb9HMeYCK2OO7aqcvKofU5zTdRXtXqUviOqbZvJvSdVguX185fgzYuyDA=="
 }
