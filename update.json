@@ -1,7 +1,7 @@
 {
-  "version": "pre-81",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-81/Drolla_Client_v_pre-81.zip",
-  "sha256": "3866ebb061aec2c53cdc687856564098cd818a0c2462559c9e8a9627b7ac923e",
-  "notes": "Schoenere Symbole im Spielmenue (Zahnrad, Mods, Farben, Tastatur, Chat, Wegpunkte)\nDie Scrollleiste im Menue kann man jetzt ziehen\nKein Scrollen mehr ins Leere",
-  "signature": "e7MBY/JjL1J2A6b4dVaGF3zg4NpvpfuCyel5i6GjRlKGsAVjZ2cjQ6JLDTS3HW3Pbg4rCCYwEv2vrBK/tjnHCQ=="
+  "version": "pre-82",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-82/Drolla_Client_v_pre-82.zip",
+  "sha256": "df230521f857ed436b86f92fba0640d657d7d4ca0818c9ce72d19022d0ea8a9f",
+  "notes": "Neue Stufe Mythisch: 48 extrem seltene Figuren (Huete, Ruecken, Schulter, Haustiere)\n10 neue grosse Effekte, z.B. Schwarzes Loch, Phoenix, Galaxie und Gewitter\n28 neue Emotes mit eigenen Effekten, z.B. Meteorsturz, Donnerschlag und Raketenstart\nWeich leuchtende Partikel und eine eigene Aura fuer jedes mythische Teil\nShop: Lichtstrahlen und schimmernde Karten, grosse Fluegel passen ganz in die Vorschau",
+  "signature": "GWNesP9itiwcQ/ia2zoAXJvnTaG/SMBUnUOL7zNp5J/WfKxRp7w7BD3EXewagY+VX+SpPf452Ay0eqb+c7eJCQ=="
 }
