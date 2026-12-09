@@ -1,7 +1,7 @@
 {
-  "version": "pre-82",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-82/Drolla_Client_v_pre-82.zip",
-  "sha256": "df230521f857ed436b86f92fba0640d657d7d4ca0818c9ce72d19022d0ea8a9f",
-  "notes": "Neue Stufe Mythisch: 48 extrem seltene Figuren (Huete, Ruecken, Schulter, Haustiere)\n10 neue grosse Effekte, z.B. Schwarzes Loch, Phoenix, Galaxie und Gewitter\n28 neue Emotes mit eigenen Effekten, z.B. Meteorsturz, Donnerschlag und Raketenstart\nWeich leuchtende Partikel und eine eigene Aura fuer jedes mythische Teil\nShop: Lichtstrahlen und schimmernde Karten, grosse Fluegel passen ganz in die Vorschau",
-  "signature": "GWNesP9itiwcQ/ia2zoAXJvnTaG/SMBUnUOL7zNp5J/WfKxRp7w7BD3EXewagY+VX+SpPf452Ay0eqb+c7eJCQ=="
+  "version": "pre-83",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-83/Drolla_Client_v_pre-83.zip",
+  "sha256": "96dba19ab77bc30320155cce6d585b8004d9ad48cd9683e82c2cb867d9ac5130",
+  "notes": "Clip-Aufnahme repariert: auf 26.x waren alle Clips komplett schwarz, jetzt zeigen sie das Spiel\nClips, Screenshots und Einstellungen aus dem Test-Start gehen nicht mehr verloren\nSuchleiste im Spiel funktioniert wieder (auch Chat und Wegpunkt-Namen auf 26.x)\nKosmetik (Kleiderschrank, Haustier, Effekt) ist jetzt standardmaessig an\nEmote-Menue neu: erstes B zeigt deine Favoriten, nochmal B alle Emotes mit Stern\nIm Launcher koennen Emotes jetzt als Favorit angelegt werden",
+  "signature": "8ADRJ81en4ySfIedWaVSXCrUF2+r3i6CfvEO8xRIO1KOKmt3AsoWYRbDB80sEMslsGfqisBAotpZRh8qlsdHCQ=="
 }
