@@ -1,7 +1,7 @@
 {
-  "version": "pre-84",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-84/Drolla_Client_v_pre-84.zip",
-  "sha256": "1f323b3a9497d4c2ab7611b41a73ad0fb44494af7cc461b2d553bf50ef5d4fca",
-  "notes": "Test-Start ueberschreibt keine Kosmetik mehr, die du danach im Launcher angelegt hast",
-  "signature": "3O3lLeLIVwMzolqBP0Ua9JO/ph9vuXW7P5zemelUXy7MdWlakgVXh4fgu/kF6Ypj9oTmy1fA0l+Plvpi++3EBw=="
+  "version": "pre-85",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-85/Drolla_Client_v_pre-85.zip",
+  "sha256": "18bdeceeeff507fd1d89056ae47df0f86b84cdb77b8d5be2ba640257fc2b3352",
+  "notes": "Welt-Backups bleiben beim Umbenennen eines Profils erhalten\nSpielzeit landet nach dem Umbenennen beim richtigen Profil\nZur Fehlersuche: GL-Fehler werden im Spiel-Log genauer beschrieben",
+  "signature": "xkUCBJmONJNtLFqHXM9RiMbTW5/hzZTGrRcryzey1FQdP0Q8qOgERFAN2vAPl2opAJtoo2nxf6xuWUTtdi6WBQ=="
 }
