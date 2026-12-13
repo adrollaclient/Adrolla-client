@@ -1,7 +1,7 @@
 {
-  "version": "pre-83",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-83/Drolla_Client_v_pre-83.zip",
-  "sha256": "96dba19ab77bc30320155cce6d585b8004d9ad48cd9683e82c2cb867d9ac5130",
-  "notes": "Clip-Aufnahme repariert: auf 26.x waren alle Clips komplett schwarz, jetzt zeigen sie das Spiel\nClips, Screenshots und Einstellungen aus dem Test-Start gehen nicht mehr verloren\nSuchleiste im Spiel funktioniert wieder (auch Chat und Wegpunkt-Namen auf 26.x)\nKosmetik (Kleiderschrank, Haustier, Effekt) ist jetzt standardmaessig an\nEmote-Menue neu: erstes B zeigt deine Favoriten, nochmal B alle Emotes mit Stern\nIm Launcher koennen Emotes jetzt als Favorit angelegt werden",
-  "signature": "8ADRJ81en4ySfIedWaVSXCrUF2+r3i6CfvEO8xRIO1KOKmt3AsoWYRbDB80sEMslsGfqisBAotpZRh8qlsdHCQ=="
+  "version": "pre-84",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-84/Drolla_Client_v_pre-84.zip",
+  "sha256": "1f323b3a9497d4c2ab7611b41a73ad0fb44494af7cc461b2d553bf50ef5d4fca",
+  "notes": "Test-Start ueberschreibt keine Kosmetik mehr, die du danach im Launcher angelegt hast",
+  "signature": "3O3lLeLIVwMzolqBP0Ua9JO/ph9vuXW7P5zemelUXy7MdWlakgVXh4fgu/kF6Ypj9oTmy1fA0l+Plvpi++3EBw=="
 }
