@@ -1,7 +1,7 @@
 {
-  "version": "pre-85",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-85/Drolla_Client_v_pre-85.zip",
-  "sha256": "18bdeceeeff507fd1d89056ae47df0f86b84cdb77b8d5be2ba640257fc2b3352",
-  "notes": "Welt-Backups bleiben beim Umbenennen eines Profils erhalten\nSpielzeit landet nach dem Umbenennen beim richtigen Profil\nZur Fehlersuche: GL-Fehler werden im Spiel-Log genauer beschrieben",
-  "signature": "xkUCBJmONJNtLFqHXM9RiMbTW5/hzZTGrRcryzey1FQdP0Q8qOgERFAN2vAPl2opAJtoo2nxf6xuWUTtdi6WBQ=="
+  "version": "pre-86",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-86/Drolla_Client_v_pre-86.zip",
+  "sha256": "1f44baed9682301b9e7c12186f95a71bd8819a45b7bf4c3321a4913c65e4e9ab",
+  "notes": "Neu: Verschenk-Codes für Shop-Sachen (unter Einstellungen im Feld Code einlösen).\nNeu: anonyme Nutzerzählung (zufällige ID, Version, ob ein Code aktiv ist), abschaltbar unter Datenschutz. Dafür einmal neu zustimmen.\nSongtexte: ausblendbar (Strg+Pfeil hoch), besseres Timing und passendere Treffer.\nAus Admin-Code wurde Code.\nViele Fehlerbehebungen: Installieren von Mods, Speichern von Wegpunkten und Einstellungen, Chat, Server-Favoriten und mehr.",
+  "signature": "/yxKChDafdjGbOSniC2Q178Aj0zblYG/mgiBwyNkr8nUyxIH3OqRFmwPm0PNekKu4EBKJ3U6ef7HAwm6gdthCQ=="
 }
