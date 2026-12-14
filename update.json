@@ -1,7 +1,7 @@
 {
-  "version": "pre-87",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-87/Drolla_Client_v_pre-87.zip",
-  "sha256": "0f9cf2bebdba471f188af73d27d1d05ff7588de75bf8bf504b38dac903791561",
-  "notes": "Neu: Ein Verschenk-Code kann jetzt mehrere Shop-Sachen auf einmal freischalten.\nCodes können außerdem ablaufen.",
-  "signature": "mX7/i8mLjSZi3/ML7lSlbFwxci5rUpj4KvyshSJMxmcLP7F64/djBhuQGjcu+M5oHd7i853obJSMFjIRIOr8BQ=="
+  "version": "pre-88",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-88/Drolla_Client_v_pre-88.zip",
+  "sha256": "38ee98590a277005cae10ecf91aeb8b6c2c18c184ec1ff08bd4d233929a05fc2",
+  "notes": "Neu: Das Rechts-Shift-Menü im Spiel ist aufgeräumt - Kacheln mit Symbol, Name und kurzem Stand, nichts wird mehr abgeschnitten.\nDer doppelte Stil-Knopf unten links ist weg.",
+  "signature": "H5HneO5VL3ZkFkO4jt+YnWaOU7H5kkwjkGZ6lf/ExVCABnKon3TaJfjY1XuYpDDfSfxiFjjtN6XOGImkizWrCA=="
 }
