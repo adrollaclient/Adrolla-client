@@ -1,7 +1,7 @@
 {
-  "version": "pre-89",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-89/Drolla_Client_v_pre-89.zip",
-  "sha256": "8b7b3818adc8d11373b3087c68458a383b0f3d53805bc3dc69d4769f96cc3f25",
-  "notes": "Fehlerbehebungen: Gekaufte Shop-Sachen bleiben beim Einlösen eines Codes erhalten.\nWird die Nutzerzählung abgeschaltet oder die Einwilligung widerrufen, wird der Zähl-Eintrag auf dem Server gelöscht (ohne Internet später).",
-  "signature": "psSIEN3Vgb4EW+F+O+nPslMYbzI4QvVKrWXDO8WDm58kwNKc2GOpSFXRcPT47N+iphc4T/8C3DAMefcnv/VaBw=="
+  "version": "pre-90",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-90/Drolla_Client_v_pre-90.zip",
+  "sha256": "f372c574a65953f530f09f7c411aa100a17bf532f55b6c57b9dd9ba34e399b17",
+  "notes": "Neu: Cosmetics bleiben auch beim Schwimmen, Kriechen und Elytra-Fliegen sichtbar.\nNeu: Cosmetics und das Drolla-Hauptmenü lassen sich in den Einstellungen ausschalten.\nDas Download-Paket ist aufgeräumt und enthält eine kurze Anleitung.",
+  "signature": "j+nD3MkoDJc3Tr+E7ov4vgwvJ6V00hUeYixTAooyxrt5Atlc1VdCWViiPN1+J4WiubwYAzeIvS1E1sSFBhGkAA=="
 }
