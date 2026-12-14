@@ -1,7 +1,7 @@
 {
-  "version": "pre-88",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-88/Drolla_Client_v_pre-88.zip",
-  "sha256": "38ee98590a277005cae10ecf91aeb8b6c2c18c184ec1ff08bd4d233929a05fc2",
-  "notes": "Neu: Das Rechts-Shift-Menü im Spiel ist aufgeräumt - Kacheln mit Symbol, Name und kurzem Stand, nichts wird mehr abgeschnitten.\nDer doppelte Stil-Knopf unten links ist weg.",
-  "signature": "H5HneO5VL3ZkFkO4jt+YnWaOU7H5kkwjkGZ6lf/ExVCABnKon3TaJfjY1XuYpDDfSfxiFjjtN6XOGImkizWrCA=="
+  "version": "pre-89",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-89/Drolla_Client_v_pre-89.zip",
+  "sha256": "8b7b3818adc8d11373b3087c68458a383b0f3d53805bc3dc69d4769f96cc3f25",
+  "notes": "Fehlerbehebungen: Gekaufte Shop-Sachen bleiben beim Einlösen eines Codes erhalten.\nWird die Nutzerzählung abgeschaltet oder die Einwilligung widerrufen, wird der Zähl-Eintrag auf dem Server gelöscht (ohne Internet später).",
+  "signature": "psSIEN3Vgb4EW+F+O+nPslMYbzI4QvVKrWXDO8WDm58kwNKc2GOpSFXRcPT47N+iphc4T/8C3DAMefcnv/VaBw=="
 }
