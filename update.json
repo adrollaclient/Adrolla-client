@@ -1,7 +1,7 @@
 {
-  "version": "pre-91",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-91/Drolla_Client_v_pre-91.zip",
-  "sha256": "e4559068b5d23b98947474f4a12b07fcb72f2dbf590f2a8acf5b687ee8ba5f5c",
-  "notes": "Neu: Drolla gibt es jetzt als Setup-Programm mit Installations-Assistent (Drolla_Client_Setup_...exe).\nBehoben: Abgeschnittene Texte und Knöpfe, vor allem in kleinen Fenstern.\nNeu: In der linken Leiste gehören Symbol und Beschriftung jetzt sichtbar zusammen.",
-  "signature": "WlterbOWLmqSCuzYX1/AcsEFPJC+VVAHeS71ycy9bvf2pjcPSjIexDd+gCG03301613A8xGFXIPq3a9ZLPivDA=="
+  "version": "pre-92",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-92/Drolla_Client_v_pre-92.zip",
+  "sha256": "00203b3eed48c4dfe1ebcbb14b2aa8e5b625f2ff1f0f279389c4f9cbf8b64450",
+  "notes": "Neu: Clips mit F8. Ist die Aufnahme aus, schaltet F8 sie ein, beim nächsten F8 werden die letzten Sekunden gespeichert.\nNeu: Unter Bilder siehst du jetzt auch deine Videos und kannst sie direkt abspielen.",
+  "signature": "VF1/E8hukrClgU6GMdV6KZBaOwjt2b1YLav5XoE2bZRwzwTl4TY3BCj9EtPRk9u0ZW2+yk8dg45coVl/8XInDw=="
 }
