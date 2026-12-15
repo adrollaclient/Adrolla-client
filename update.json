@@ -1,7 +1,7 @@
 {
-  "version": "pre-90",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-90/Drolla_Client_v_pre-90.zip",
-  "sha256": "f372c574a65953f530f09f7c411aa100a17bf532f55b6c57b9dd9ba34e399b17",
-  "notes": "Neu: Cosmetics bleiben auch beim Schwimmen, Kriechen und Elytra-Fliegen sichtbar.\nNeu: Cosmetics und das Drolla-Hauptmenü lassen sich in den Einstellungen ausschalten.\nDas Download-Paket ist aufgeräumt und enthält eine kurze Anleitung.",
-  "signature": "j+nD3MkoDJc3Tr+E7ov4vgwvJ6V00hUeYixTAooyxrt5Atlc1VdCWViiPN1+J4WiubwYAzeIvS1E1sSFBhGkAA=="
+  "version": "pre-91",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-91/Drolla_Client_v_pre-91.zip",
+  "sha256": "e4559068b5d23b98947474f4a12b07fcb72f2dbf590f2a8acf5b687ee8ba5f5c",
+  "notes": "Neu: Drolla gibt es jetzt als Setup-Programm mit Installations-Assistent (Drolla_Client_Setup_...exe).\nBehoben: Abgeschnittene Texte und Knöpfe, vor allem in kleinen Fenstern.\nNeu: In der linken Leiste gehören Symbol und Beschriftung jetzt sichtbar zusammen.",
+  "signature": "WlterbOWLmqSCuzYX1/AcsEFPJC+VVAHeS71ycy9bvf2pjcPSjIexDd+gCG03301613A8xGFXIPq3a9ZLPivDA=="
 }
