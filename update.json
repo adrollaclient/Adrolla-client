@@ -1,7 +1,7 @@
 {
-  "version": "pre-92",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-92/Drolla_Client_v_pre-92.zip",
-  "sha256": "00203b3eed48c4dfe1ebcbb14b2aa8e5b625f2ff1f0f279389c4f9cbf8b64450",
-  "notes": "Neu: Clips mit F8. Ist die Aufnahme aus, schaltet F8 sie ein, beim nächsten F8 werden die letzten Sekunden gespeichert.\nNeu: Unter Bilder siehst du jetzt auch deine Videos und kannst sie direkt abspielen.",
-  "signature": "VF1/E8hukrClgU6GMdV6KZBaOwjt2b1YLav5XoE2bZRwzwTl4TY3BCj9EtPRk9u0ZW2+yk8dg45coVl/8XInDw=="
+  "version": "pre-93",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-93/Drolla_Client_v_pre-93.zip",
+  "sha256": "519eab569e784190ca136509aa9675c1d0bf04f7d02a9d4119f6d192a258336f",
+  "notes": "Neu: Clip-Länge zum Anklicken: 10s, 30s, 1m, 2m oder 5m.\nBehoben: Anzeigen im Spiel liegen nicht mehr übereinander; Symbole und Menüseiten sehen besser aus.\nSicherheit: Mehrere Lücken geschlossen. Bitte aktualisieren.",
+  "signature": "majg4blGV0nuVmohYfWOvlSH7jaHMowxJsfaK1jWe6r+hR4lNJxbPZZkd6sAhHzHuzBEmViKLQ4eJ9ZgOinrCw=="
 }
