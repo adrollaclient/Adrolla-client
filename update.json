@@ -1,7 +1,7 @@
 {
-  "version": "pre-95",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-95/Drolla_Client_v_pre-95.zip",
-  "sha256": "6ddde0f8d951ce6ec6ca28882195797ddfa53e4bd040265927a957897a0943f3",
-  "notes": "Neu: Microsoft-Anmeldung mit eigener Drolla-App-ID eingebaut.\nHinweis: Der Minecraft-Login funktioniert, sobald Mojang die App freigegeben hat.",
-  "signature": "hXD7LuZQ2eaNRYOj1nfofRg+0BpbMv7MzBEHb1XbhV/F0+LIMrJj7jTa/Zxg3P7ubPWth80VACmPiUnhkO/eAQ=="
+  "version": "pre-96",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-96/Drolla_Client_v_pre-96.zip",
+  "sha256": "71ae8ec27fc252fed1cb2e1bc3acf06104fec053e1b7ae66c58f213525d619d6",
+  "notes": "Neu: Shop-Code unter Einstellungen > Konto. Damit siehst du dein Konto (Drollas, Sachen, angelegte Kosmetik) im Drolla-Shop im Browser.\nFlügel und Haustier-Baukasten gibt es nicht mehr im Shop.\nShop-Vorschau: ohne Anmeldung ein Alien, angemeldet dein eigener Skin.",
+  "signature": "Nlutjf2USj0BWChTAr2X90biU7zm5cZLxBC9eOPOiRV0mENUtsvk+bcumqiPiBKFRtOnh2r5eYL6qtT8geIYDw=="
 }
