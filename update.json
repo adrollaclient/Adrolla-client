@@ -1,7 +1,7 @@
 {
-  "version": "pre-94",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-94/Drolla_Client_v_pre-94.zip",
-  "sha256": "63802311fa4d587d67a6d2ef316d22208224dd91b855b4c4eb30e550fa769c8e",
-  "notes": "Neue Clip-Aufnahme (F8)\n- Clips jetzt in 30, 60, 120 oder 240 FPS und in HD (1080p) oder Original-Größe\n- Aufnahme über die Grafikkarte (NVIDIA, AMD oder Intel QuickSync) als MP4, wie bei Medal: der Prozessor wird kaum belastet\n- Ohne passenden Video-Chip nimmt Drolla wie bisher mit dem Prozessor auf, jetzt mit schnellerem Bildpacker\n- Neue Einstellungen: Aufnahme über Grafikkarte/Prozessor und was bei zu wenig Leistung bleibt (HD oder FPS)\n- Hinweis im Spiel, wenn die gewählten FPS nicht erreicht werden, und woran es liegt\n- Launcher: MP4-Clips erscheinen unter Bilder mit Vorschaubild und Länge und öffnen im Windows-Videoplayer\n\nHinweis: Mehr Bilder, als das Spiel selbst zeichnet, kann ein Clip nicht haben. Auf Laptops mit zwei Grafikkarten am besten im Launcher 'Grafikkarte für Minecraft' auf 'Leistung' stellen.",
-  "signature": "CGGOhmkM6wPwoH66LuR+Oh0Xq/tTTCu4wSsc+ZST+7vk4iIitXp9yyAQaE4fL6c+bZ69zglo99Rig0O/FYGCBw=="
+  "version": "pre-95",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-95/Drolla_Client_v_pre-95.zip",
+  "sha256": "6ddde0f8d951ce6ec6ca28882195797ddfa53e4bd040265927a957897a0943f3",
+  "notes": "Neu: Microsoft-Anmeldung mit eigener Drolla-App-ID eingebaut.\nHinweis: Der Minecraft-Login funktioniert, sobald Mojang die App freigegeben hat.",
+  "signature": "hXD7LuZQ2eaNRYOj1nfofRg+0BpbMv7MzBEHb1XbhV/F0+LIMrJj7jTa/Zxg3P7ubPWth80VACmPiUnhkO/eAQ=="
 }
