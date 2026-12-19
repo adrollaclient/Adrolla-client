@@ -1,7 +1,7 @@
 {
-  "version": "pre-93",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-93/Drolla_Client_v_pre-93.zip",
-  "sha256": "519eab569e784190ca136509aa9675c1d0bf04f7d02a9d4119f6d192a258336f",
-  "notes": "Neu: Clip-Länge zum Anklicken: 10s, 30s, 1m, 2m oder 5m.\nBehoben: Anzeigen im Spiel liegen nicht mehr übereinander; Symbole und Menüseiten sehen besser aus.\nSicherheit: Mehrere Lücken geschlossen. Bitte aktualisieren.",
-  "signature": "majg4blGV0nuVmohYfWOvlSH7jaHMowxJsfaK1jWe6r+hR4lNJxbPZZkd6sAhHzHuzBEmViKLQ4eJ9ZgOinrCw=="
+  "version": "pre-94",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-94/Drolla_Client_v_pre-94.zip",
+  "sha256": "63802311fa4d587d67a6d2ef316d22208224dd91b855b4c4eb30e550fa769c8e",
+  "notes": "Neue Clip-Aufnahme (F8)\n- Clips jetzt in 30, 60, 120 oder 240 FPS und in HD (1080p) oder Original-Größe\n- Aufnahme über die Grafikkarte (NVIDIA, AMD oder Intel QuickSync) als MP4, wie bei Medal: der Prozessor wird kaum belastet\n- Ohne passenden Video-Chip nimmt Drolla wie bisher mit dem Prozessor auf, jetzt mit schnellerem Bildpacker\n- Neue Einstellungen: Aufnahme über Grafikkarte/Prozessor und was bei zu wenig Leistung bleibt (HD oder FPS)\n- Hinweis im Spiel, wenn die gewählten FPS nicht erreicht werden, und woran es liegt\n- Launcher: MP4-Clips erscheinen unter Bilder mit Vorschaubild und Länge und öffnen im Windows-Videoplayer\n\nHinweis: Mehr Bilder, als das Spiel selbst zeichnet, kann ein Clip nicht haben. Auf Laptops mit zwei Grafikkarten am besten im Launcher 'Grafikkarte für Minecraft' auf 'Leistung' stellen.",
+  "signature": "CGGOhmkM6wPwoH66LuR+Oh0Xq/tTTCu4wSsc+ZST+7vk4iIitXp9yyAQaE4fL6c+bZ69zglo99Rig0O/FYGCBw=="
 }
