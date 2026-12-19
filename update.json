@@ -1,7 +1,7 @@
 {
-  "version": "pre-96",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-96/Drolla_Client_v_pre-96.zip",
-  "sha256": "71ae8ec27fc252fed1cb2e1bc3acf06104fec053e1b7ae66c58f213525d619d6",
-  "notes": "Neu: Shop-Code unter Einstellungen > Konto. Damit siehst du dein Konto (Drollas, Sachen, angelegte Kosmetik) im Drolla-Shop im Browser.\nFlügel und Haustier-Baukasten gibt es nicht mehr im Shop.\nShop-Vorschau: ohne Anmeldung ein Alien, angemeldet dein eigener Skin.",
-  "signature": "Nlutjf2USj0BWChTAr2X90biU7zm5cZLxBC9eOPOiRV0mENUtsvk+bcumqiPiBKFRtOnh2r5eYL6qtT8geIYDw=="
+  "version": "pre-97",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-97/Drolla_Client_v_pre-97.zip",
+  "sha256": "ae155396d83ee70f9def6d342495ff7a747ff543431218db872b8044e555fb60",
+  "notes": "Glücksrad entfernt (deine Drollas bleiben erhalten)\nDeutlicher Hinweis: Drolla Client ist ein inoffizielles Fan-Projekt, nicht von Mojang oder Microsoft",
+  "signature": "v0PBY004De4lkik0NR7vtp4exP2OSNEZcH9XhwCoF7g4vtVMyUFcd8Y/vVPkNEEuQgsQdwaos9jY/zdjysMBBA=="
 }
