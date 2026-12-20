@@ -4,9 +4,9 @@
 
 Kostenloser Minecraft-Launcher mit eigenem Ingame-Menü, FPS-Boost, Freunden und Cosmetics.
 
-- Webseite und Download: https://adrollaclient.github.io/Adrolla-client/
-- Shop: https://adrollaclient.github.io/Adrolla-client/shop/
-- Releases: https://github.com/adrollaclient/Adrolla-client/releases
+- Webseite und Download: https://adrollaclient.github.io/Drolla/
+- Shop: https://adrollaclient.github.io/Drolla/shop/
+- Releases: https://github.com/adrollaclient/Drolla/releases
 
 Du brauchst ein eigenes Minecraft-Java-Konto.
 
