@@ -1,7 +1,7 @@
 {
-  "version": "pre-101",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-101/Drolla_Client_v_pre-101.zip",
-  "sha256": "89629a664f54ebfb07450681fcbcc76252bc78439c1a15865466d9b20ad70841",
-  "notes": "68 neue Cosmetics im Shop: Haustiere, Hüte, Rücken, Schulter, Emotes, Effekte und Namensfarben\nQualle und Wolkendrache in 5 Farben (Farbe im Shop oder im Spiel wählbar)\nÜberarbeitete Figuren, Effekte und Emotes\nOrakel und Helix aus dem Shop entfernt",
-  "signature": "OWpCZPzYh26H9GB3720gxgfkhEvf8HPFg4FTb8RoB+mwJmbW1Gs5sCtvuECV00BFCIYkf3sK9/+LNIJpkFgbBw=="
+  "version": "pre-102",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-102/Drolla_Client_v_pre-102.zip",
+  "sha256": "facba2a4fd7cadd4cf389b8b5fcf42a2e96c1d2e3d79572cfdca4ccfcc48a681",
+  "notes": "Vorbereitung für den neuen GitHub-Namen drollaclient: Updates kommen künftig von dort, der alte Weg funktioniert weiter.",
+  "signature": "sOVbCUOzWXckkT1473VD15ba/JWPK3ijvsZrm3gNFlKBuV9r/Jr+lFexLQvKKWGq2DvL0hW2Q6L5OtusXyv6Bg=="
 }
