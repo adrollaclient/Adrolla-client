@@ -1,7 +1,7 @@
 {
-  "version": "pre-99",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-99/Drolla_Client_v_pre-99.zip",
-  "sha256": "7d6213abb5ef556df4e79a19048f4b1c9affb8f7a4f6f7e34c43c2e347fb4f10",
-  "notes": "Vorbereitung auf die Microsoft-Freigabe:\n- Fullbright entfernt\n- Minimap zeigt keine anderen Spieler mehr\n- Herz-Anzeige nur noch über Mobs und Tieren\n- Shop: Hinweis, dass alles nur Kosmetik ist und es Drollas nie für echtes Geld gibt\n- Datenschutztext mit Support-Mail ergänzt",
-  "signature": "FEIT/iCBXg+0oKuaclwmD+oozPDRlfATfLaI6NATK3toqgTfG7/QcuI8EtY1j5UHBl59OAq4JcOuuIJ1cE64Dg=="
+  "version": "pre-100",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-100/Drolla_Client_v_pre-100.zip",
+  "sha256": "a1f0607a5f0566f87fb423dafb8947a188d38fba1888ca25dcf0cd5d37d4aec2",
+  "notes": "Englisch: Sprache in Einstellungen → Allgemein → Sprache / Language umstellbar (gilt nach Neustart), auch beim ersten Start wählbar. Webseiten haben jetzt einen DE/EN-Knopf.",
+  "signature": "X4W7sunzWJyiKE11phkPNP0Xm/TzNZlSrIVZGD4EOWwgode/TjRgareacuU3PthOanqjvzcenYw1VEjwicEPCQ=="
 }
