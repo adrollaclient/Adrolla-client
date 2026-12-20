@@ -1,7 +1,7 @@
 {
-  "version": "pre-98",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-98/Drolla_Client_v_pre-98.zip",
-  "sha256": "e9d0153a1655e8838ac71daf3fac74afc969784f4ff3c03e8e1a999bf47802bc",
-  "notes": "Der Demo-Modus ist entfernt: Minecraft startet nur noch mit angemeldetem Microsoft-Konto.\nDer Test-Start braucht jetzt ebenfalls ein Konto.",
-  "signature": "I0sknRTtIazbKTlPNEoNUx72Mg7K+Ccj8g5HeNKyMhWymYPKFqmkwNW5IpY+388Bib1JVT8PmvImiKvP8mlSBQ=="
+  "version": "pre-99",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-99/Drolla_Client_v_pre-99.zip",
+  "sha256": "7d6213abb5ef556df4e79a19048f4b1c9affb8f7a4f6f7e34c43c2e347fb4f10",
+  "notes": "Vorbereitung auf die Microsoft-Freigabe:\n- Fullbright entfernt\n- Minimap zeigt keine anderen Spieler mehr\n- Herz-Anzeige nur noch über Mobs und Tieren\n- Shop: Hinweis, dass alles nur Kosmetik ist und es Drollas nie für echtes Geld gibt\n- Datenschutztext mit Support-Mail ergänzt",
+  "signature": "FEIT/iCBXg+0oKuaclwmD+oozPDRlfATfLaI6NATK3toqgTfG7/QcuI8EtY1j5UHBl59OAq4JcOuuIJ1cE64Dg=="
 }
