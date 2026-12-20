@@ -1,7 +1,7 @@
 {
-  "version": "pre-100",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-100/Drolla_Client_v_pre-100.zip",
-  "sha256": "a1f0607a5f0566f87fb423dafb8947a188d38fba1888ca25dcf0cd5d37d4aec2",
-  "notes": "Englisch: Sprache in Einstellungen → Allgemein → Sprache / Language umstellbar (gilt nach Neustart), auch beim ersten Start wählbar. Webseiten haben jetzt einen DE/EN-Knopf.",
-  "signature": "X4W7sunzWJyiKE11phkPNP0Xm/TzNZlSrIVZGD4EOWwgode/TjRgareacuU3PthOanqjvzcenYw1VEjwicEPCQ=="
+  "version": "pre-101",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-101/Drolla_Client_v_pre-101.zip",
+  "sha256": "89629a664f54ebfb07450681fcbcc76252bc78439c1a15865466d9b20ad70841",
+  "notes": "68 neue Cosmetics im Shop: Haustiere, Hüte, Rücken, Schulter, Emotes, Effekte und Namensfarben\nQualle und Wolkendrache in 5 Farben (Farbe im Shop oder im Spiel wählbar)\nÜberarbeitete Figuren, Effekte und Emotes\nOrakel und Helix aus dem Shop entfernt",
+  "signature": "OWpCZPzYh26H9GB3720gxgfkhEvf8HPFg4FTb8RoB+mwJmbW1Gs5sCtvuECV00BFCIYkf3sK9/+LNIJpkFgbBw=="
 }
