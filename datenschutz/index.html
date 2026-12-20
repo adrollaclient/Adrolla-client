@@ -21,14 +21,26 @@ nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 8px}
 .note{background:rgba(232,181,46,.14);border:1px solid rgba(232,181,46,.4);border-radius:12px;padding:12px 16px;color:var(--ink)}
 footer{margin-top:56px;font-size:14px;color:var(--muted)}
 </style>
+<style>.lang{float:right;min-height:36px;min-width:46px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:800 13px/1 system-ui,sans-serif;letter-spacing:.05em;cursor:pointer}.lang:hover{border-color:var(--rose)}html[lang=en] .de-only{display:none}</style>
+<script>window.I18N_EN={"Datenschutz & Impressum · Drolla Client": "Privacy & Terms · Drolla Client", "Datenschutzerklärung, Impressum und Nutzungsbedingungen des Drolla Client (inoffizieller Launcher für Minecraft: Java Edition). Privacy policy and terms in English.": "Privacy policy and terms of Drolla Client, an unofficial launcher for Minecraft: Java Edition.", "Datenschutz & Impressum": "Privacy & Terms", "Drolla Client ist ein inoffizielles Fan-Projekt. Es ist nicht von Mojang oder Microsoft, nicht mit ihnen verbunden und nicht von ihnen unterstützt. Minecraft ist eine Marke von Mojang Studios / Microsoft.": "Drolla Client is an unofficial fan project. It is not made by Mojang or Microsoft, not affiliated with them and not endorsed by them. Minecraft is a trademark of Mojang Studios / Microsoft.", ". The German text above is the authoritative version.": ". The German version (DE button at the top) is the authoritative version.", "© 2026 Drolla Client. Drolla Client ist ein inoffizielles Fan-Projekt. Es ist nicht von Mojang oder Microsoft, nicht mit ihnen verbunden und nicht von ihnen unterstützt. Minecraft ist eine Marke von Mojang Studios / Microsoft.": "© 2026 Drolla Client. Drolla Client is an unofficial fan project. It is not made by Mojang or Microsoft, not affiliated with them and not endorsed by them. Minecraft is a trademark of Mojang Studios / Microsoft."};
+const N = s => (window.I18N_EN[s] !== undefined ? window.I18N_EN[s] : s);
+const NUM = s => s.replace(/\./g, ',');
+const MON = {Januar: 'January', Februar: 'February', 'März': 'March', April: 'April', Mai: 'May', Juni: 'June', Juli: 'July', August: 'August', September: 'September', Oktober: 'October', November: 'November', Dezember: 'December'};
+window.I18N_RX = [
+  [/^\d{1,3}(\.\d{3})+$/, m => NUM(m)],
+  [/^(\d+),(\d) MB$/, '$1.$2 MB'],
+  [/^Version (pre-\d+) für Windows 10 und 11, Setup (\d+),(\d) MB$/, 'Version $1 for Windows 10 and 11, setup $2.$3 MB'],
+];
+</script>
 </head>
 <body>
 <div class="wrap">
-<p><a href="../">← Drolla Client</a></p>
+<p><button type="button" class="lang" id="lang-btn" data-noi18n aria-label="Switch to English" title="Switch to English">EN</button><a href="../">← Drolla Client</a></p>
 <h1>Datenschutz &amp; Impressum</h1>
-<nav><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#bedingungen">Nutzungsbedingungen</a><a href="#english">English: Privacy &amp; Terms</a></nav>
+<nav class="de-only"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="#bedingungen">Nutzungsbedingungen</a><a href="#english">English: Privacy &amp; Terms</a></nav>
 <p class="note">Drolla Client ist ein inoffizielles Fan-Projekt. Es ist nicht von Mojang oder Microsoft, nicht mit ihnen verbunden und nicht von ihnen unterstützt. Minecraft ist eine Marke von Mojang Studios / Microsoft.<br><span lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</span></p>
 
+<div class="de-only">
 <h2 id="impressum">Impressum &amp; Kontakt</h2>
 <h3>Anbieter</h3>
 <p>Betreiber des Drolla Client (privates, nicht-kommerzielles Projekt)</p>
@@ -110,6 +122,7 @@ footer{margin-top:56px;font-size:14px;color:var(--muted)}
 <li>Drolla wird ohne Gewähr bereitgestellt. Mods und Ressourcenpakete von Dritten nutzt du auf eigene Gefahr.</li>
 </ul>
 
+</div>
 <h2 id="english" lang="en">English: Privacy Policy &amp; Terms (summary)</h2>
 <div lang="en">
 <p>Drolla Client is a free, unofficial launcher for Minecraft: Java Edition on Windows, made by a private, non-commercial developer. Contact: <a href="mailto:drollaclient.support@gmail.com">drollaclient.support@gmail.com</a> or <a href="https://github.com/adrollaclient/Adrolla-client/issues">GitHub issues</a>. The German text above is the authoritative version.</p>
@@ -138,5 +151,96 @@ footer{margin-top:56px;font-size:14px;color:var(--muted)}
 <p><a href="../">Drolla Client</a> · <a href="../shop/">Shop</a> · <a href="https://github.com/adrollaclient/Adrolla-client">GitHub</a></p>
 </footer>
 </div>
+<script>
+/* Sprache DE/EN: übersetzt Texte und Attribute der Seite zur Laufzeit. Deutsch steht im HTML, Englisch in I18N_EN. */
+(() => {
+const KEY = 'drolla-lang';
+const EN = window.I18N_EN || {}, RX = window.I18N_RX || [];
+const ATTRS = ['aria-label', 'placeholder', 'title', 'alt'];
+const q = new URLSearchParams(location.search).get('lang');
+let lang = q === 'en' || q === 'de' ? q : null;
+try { lang = lang || localStorage.getItem(KEY); } catch (e) {}
+if (lang !== 'en' && lang !== 'de') lang = /^de\b/i.test(navigator.language || 'de') ? 'de' : 'en';
+const tr = s => {
+  const k = s.replace(/\s+/g, ' ').trim();
+  if (!k) return null;
+  let e = Object.prototype.hasOwnProperty.call(EN, k) ? EN[k] : undefined;
+  if (e === undefined) for (const [r, v] of RX) if (r.test(k)) { e = k.replace(r, v); break; }
+  if (e === undefined) return null;
+  const lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0];
+  return lead + e + tail;
+};
+const skip = n => { const p = n.nodeType === 1 ? n : n.parentElement; return !p || p.closest('script,style,[data-noi18n]'); };
+const TXT = new WeakMap(), ATT = new WeakMap();
+const doText = n => {
+  if (skip(n)) return;
+  const st = TXT.get(n);
+  if (st && n.data === st.en) return;
+  const e = tr(n.data);
+  if (e != null && e !== n.data) { TXT.set(n, {de: n.data, en: e}); n.data = e; }
+};
+const doAttr = (el, a) => {
+  if (skip(el)) return;
+  const v = el.getAttribute(a);
+  if (v == null) return;
+  const m = ATT.get(el) || {};
+  if (m[a] && v === m[a].en) return;
+  const e = tr(v);
+  if (e != null && e !== v) { m[a] = {de: v, en: e}; ATT.set(el, m); el.setAttribute(a, e); }
+};
+const doHref = el => {
+  if (!el.dataset.deHref) el.dataset.deHref = el.getAttribute('href');
+  el.setAttribute('href', lang === 'en' ? el.dataset.hrefEn : el.dataset.deHref);
+};
+const walk = root => {
+  if (root.nodeType === 3) return doText(root);
+  if (root.nodeType !== 1) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode()) doText(n);
+  const els = [root, ...root.querySelectorAll('*')];
+  for (const el of els) for (const a of ATTRS) if (el.hasAttribute && el.hasAttribute(a)) doAttr(el, a);
+};
+const revert = () => {
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode()) { const st = TXT.get(n); if (st && n.data === st.en) n.data = st.de; TXT.delete(n); }
+  for (const el of document.body.querySelectorAll('*')) {
+    const m = ATT.get(el); if (!m) continue;
+    for (const a in m) if (el.getAttribute(a) === m[a].en) el.setAttribute(a, m[a].de);
+    ATT.delete(el);
+  }
+};
+const meta = {title: document.title, desc: (document.querySelector('meta[name=description]') || {}).content};
+const btn = document.getElementById('lang-btn');
+const apply = () => {
+  document.documentElement.lang = lang;
+  if (lang === 'en') walk(document.body); else revert();
+  document.title = lang === 'en' ? (tr(meta.title) || meta.title).trim() : meta.title;
+  const md = document.querySelector('meta[name=description]');
+  if (md && meta.desc) md.content = lang === 'en' ? (tr(meta.desc) || meta.desc).trim() : meta.desc;
+  document.querySelectorAll('[data-href-en]').forEach(doHref);
+  if (btn) {
+    btn.textContent = lang === 'en' ? 'DE' : 'EN';
+    btn.setAttribute('aria-label', lang === 'en' ? 'Auf Deutsch umstellen' : 'Switch to English');
+    btn.title = btn.getAttribute('aria-label');
+  }
+  document.dispatchEvent(new CustomEvent('drolla-lang', {detail: lang}));
+};
+new MutationObserver(ms => {
+  if (lang !== 'en') return;
+  for (const m of ms) {
+    if (m.type === 'characterData') doText(m.target);
+    else if (m.type === 'attributes') doAttr(m.target, m.attributeName);
+    else m.addedNodes.forEach(walk);
+  }
+}).observe(document.body, {subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS});
+window.L = {get lang() { return lang; }, t: s => (lang === 'en' ? (tr(String(s)) || String(s)).trim() : s)};
+if (btn) btn.addEventListener('click', () => {
+  lang = lang === 'en' ? 'de' : 'en';
+  try { localStorage.setItem(KEY, lang); } catch (e) {}
+  apply();
+});
+apply();
+})();
+</script>
 </body>
 </html>
