@@ -1,7 +1,7 @@
 {
-  "version": "pre-103",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-103/Drolla_Client_v_pre-103.zip",
-  "sha256": "7436e9466d219577ccc6ece70169d9e5cb05c59a7e73ef2298c7536472b110ac",
-  "notes": "Neu im Spiel: Erfolge, Stoppuhr (J), Inventar-Anzeige, Warnungen, Nether-Koordinaten und Lichtwert. Neu im Launcher: Deine Woche, Erinnerungsbild, Feuerwerk-Effekt und die Farben Sakura, Ocean und Gold. Dazu viele Fehlerbehebungen und mehr Sicherheit bei Chat, Codes und Konto.",
-  "signature": "5h7ngWnEXkm6CLJJfrkjC1FRJvKHDSaSLsXaOPLTxs3W3u4+0roVz/6o626h3Sjh87iEbJt6njTfE3nSlDCODQ=="
+  "version": "pre-104",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-104/Drolla_Client_v_pre-104.zip",
+  "sha256": "555959f315a0410b3e5af4d01e807bcd6cea0e0f444375ac7ce4225dde8a87b7",
+  "notes": "Neu im Spiel: Spielhalle mit Snake, 2048 und Reaktionstest (Taste K) und Notizen im Bild (Taste O). Neu im Launcher: dein Jahresrückblick als Bild, Schnellsuche mit Strg+K und der Effekt Lichterkette.",
+  "signature": "qJd5G5On/FPdcKrSscmuDcUZlT+6KJ5hbTgqNjTM+Yjfy94MwQYD/nrAIEZ4voGPOIgrnx/118lvZlre0yG/BQ=="
 }
