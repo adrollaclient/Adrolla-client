@@ -66,7 +66,7 @@ window.I18N_RX = [
 <li>Einstellungen (z. B. Farbe, Arbeitsspeicher, Leistungsmodus), Profile mit Spielzeit, Mods, Mod-Bibliothek und Ressourcenpakete in deinem Benutzer- und im Client-Ordner.</li>
 <li>Deine Skin-Bibliothek und selbst erstellte Capes. Von einem Foto wird nur das fertige Cape-Bild gespeichert, nicht das Foto selbst.</li>
 <li>Deine Microsoft-/Minecraft-Sitzung, verschlüsselt gespeichert (nur dein Benutzerkonto kann sie lesen).</li>
-<li>Deine Microsoft- und Minecraft-Zugangsdaten (Tokens) verlassen deinen PC nur in Richtung Microsoft/Xbox/Mojang. Der Drolla-Server bekommt sie nie; er prüft deine Anmeldung über Mojangs offiziellen Sitzungsdienst.</li>
+<li>Deine Microsoft- und Minecraft-Zugangsdaten (Tokens) verlassen deinen PC nur in Richtung Microsoft/Xbox/Mojang. Der Drolla-Server bekommt sie nie; er prüft deine Anmeldung anhand einer von Mojang unterschriebenen Bestätigung (dein öffentliches Profil und ein öffentlicher Schlüssel), die er nicht speichert.</li>
 <li>Diese Einwilligung (Datum und Version).</li>
 <li>Zur Einstellung von Arbeitsspeicher und Leistungsmodus liest der Client Prozessorkerne sowie gesamten und freien Arbeitsspeicher deines PCs aus. Diese Werte bleiben auf deinem PC und werden nicht gesendet.</li>
 </ul>
@@ -134,7 +134,7 @@ window.I18N_RX = [
 </ul>
 <h3>Data on the Drolla server (optional features)</h3>
 <ul>
-<li>Friends, end-to-end encrypted chat (X25519 + AES-256-GCM), shared waypoints, custom capes for friends and the free cosmetic currency "Drollas" are tied to your Minecraft name and UUID. Your login to the Drolla server is verified through Mojang's official session service.</li>
+<li>Friends, end-to-end encrypted chat (X25519 + AES-256-GCM), shared waypoints, custom capes for friends and the free cosmetic currency "Drollas" are tied to your Minecraft name and UUID. Your login to the Drolla server is verified using a confirmation signed by Mojang (your public profile and a public key), which it does not store.</li>
 <li>Optional anonymous usage count with a random install ID (can be switched off; deleted after 90 days of inactivity).</li>
 <li>The server runs on Cloudflare Workers. You can export all your data and delete your account at any time in the client (Settings → Privacy).</li>
 </ul>
