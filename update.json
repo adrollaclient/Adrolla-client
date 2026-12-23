@@ -1,7 +1,7 @@
 {
-  "version": "pre-104",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-104/Drolla_Client_v_pre-104.zip",
-  "sha256": "555959f315a0410b3e5af4d01e807bcd6cea0e0f444375ac7ce4225dde8a87b7",
-  "notes": "Neu im Spiel: Spielhalle mit Snake, 2048 und Reaktionstest (Taste K) und Notizen im Bild (Taste O). Neu im Launcher: dein Jahresrückblick als Bild, Schnellsuche mit Strg+K und der Effekt Lichterkette.",
-  "signature": "qJd5G5On/FPdcKrSscmuDcUZlT+6KJ5hbTgqNjTM+Yjfy94MwQYD/nrAIEZ4voGPOIgrnx/118lvZlre0yG/BQ=="
+  "version": "pre-105",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-105/Drolla_Client_v_pre-105.zip",
+  "sha256": "b34ad17a02ff591b4109aa52f8d9d5ebfe550f84ea38de5a61b6496ad490b643",
+  "notes": "Repariert: Freunde, Drollas, Chat und Shop laden wieder. Die Anmeldung am Drolla-Server läuft jetzt auf einem neuen Weg, weil Mojang den alten nicht mehr beantwortet. Neu: Minecraft 26.4 und 26.4.1 mit allen Drolla-Funktionen.",
+  "signature": "ym5OI0BuPfoQmInooX0QWWkAGNfmxWWUkysPcwsF+NhTKY9ZNYEA81fIeaCVOfrKnAIuE4zar94OCb/71ID3Bw=="
 }
