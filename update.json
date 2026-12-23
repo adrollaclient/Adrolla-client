@@ -1,7 +1,7 @@
 {
-  "version": "pre-102",
-  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-102/Drolla_Client_v_pre-102.zip",
-  "sha256": "facba2a4fd7cadd4cf389b8b5fcf42a2e96c1d2e3d79572cfdca4ccfcc48a681",
-  "notes": "Vorbereitung für den neuen GitHub-Namen drollaclient: Updates kommen künftig von dort, der alte Weg funktioniert weiter.",
-  "signature": "sOVbCUOzWXckkT1473VD15ba/JWPK3ijvsZrm3gNFlKBuV9r/Jr+lFexLQvKKWGq2DvL0hW2Q6L5OtusXyv6Bg=="
+  "version": "pre-103",
+  "url": "https://github.com/adrollaclient/Adrolla-client/releases/download/v-pre-103/Drolla_Client_v_pre-103.zip",
+  "sha256": "7436e9466d219577ccc6ece70169d9e5cb05c59a7e73ef2298c7536472b110ac",
+  "notes": "Neu im Spiel: Erfolge, Stoppuhr (J), Inventar-Anzeige, Warnungen, Nether-Koordinaten und Lichtwert. Neu im Launcher: Deine Woche, Erinnerungsbild, Feuerwerk-Effekt und die Farben Sakura, Ocean und Gold. Dazu viele Fehlerbehebungen und mehr Sicherheit bei Chat, Codes und Konto.",
+  "signature": "5h7ngWnEXkm6CLJJfrkjC1FRJvKHDSaSLsXaOPLTxs3W3u4+0roVz/6o626h3Sjh87iEbJt6njTfE3nSlDCODQ=="
 }
